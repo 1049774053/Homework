@@ -1,0 +1,13 @@
+app:
+  name: dj-log-agent
+  env: dev
+
+llm:
+  provider: openai_compatible
+  base_url: http://127.0.0.1:8000/v1
+  model: your-local-model
+  temperature: 0
+  timeout_seconds: 0
+
+agent:
+  system_prompt_path: prompts/eol_log_analyzer_system.txt
